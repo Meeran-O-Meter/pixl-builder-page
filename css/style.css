@@ -350,3 +350,11 @@ body{
     margin-left: 2rem;
     text-align: center;
 }
+
+.toggle-interior:hover{
+    cursor: pointer;
+}
+
+.toggle-exterior{
+    background-color: #0D0D0D;
+}

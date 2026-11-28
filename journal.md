@@ -301,3 +301,71 @@ That's about it! Next Section's up: My Crew (ahh this is kinda making me cringe)
 
 Love,
 Meeran
+
+# 28 November 2026
+## Pixl Version: Page 2 My Crew
+*HTML:*
+1. Crew section div
+2. Crew member div
+3. Crew profile picture
+4. Crew text div
+5. Crew name <p>
+6. Crew descriptions (2 <p>)
+7. Oh, and the section's title of course! You'll see it at the top, "My crew" in a box design
+
+*CSS:*
+Phew I did a lot
+1. Changing the cursors to custom ones! Like the ones on the Pixl Website. It was changed for the toggle button (I had to remove the original hover in base.css for it), profile pictures, and essentially anything with that distinct box design around it with a box shadow
+2. Styling the profile divs, mainly styling the img so it has the design I mentioned earlier with box shadow and a transform when it's hovered
+3. Crew member name
+4. Crew member descriptions
+5. The section title
+Man..I thought I did more.
+
+After making a single one, it was easy work since I just had to swap the names! Man do I love reusable code.
+Then, I reused the <hr> tag I styled from before (I edited it's top margin so it's more suitable to be reused), and voila! I finished up the crew section just like that. 
+I also imported the pixelated profiles of the orgs and reviewers!
+
+See how important it is to check the journals so I don't get flagged for copy pasting my OWN code? Good on you for checking :)
+
+![image](https://cdn.hackclub.com/01a22272-223c-7292-93fe-8a9c7120ffe9/paste-1795874232165.png)
+![image](https://cdn.hackclub.com/01a22272-3dc3-7f92-a63c-13f22314c4bc/paste-1795874241399.png)
+
+That's it for this session. Next up's the Contribution section
+
+Love, 
+Meeran
+
+
+# 28 November 2026
+## Pixl Version: Page 3 Contributions to the Core
+
+*HTML:*
+1. Section title, like usual
+2. Section div, like usual
+3. Contribution div
+4. Contribution Project Logo
+5. Contribution Project Name
+6. Contributions Project Description
+7. Contribution Project Stat gains--man, you know the drills
+Anyhow,I also imported the icons for the RE, pixels and hours.
+\
+*CSS:*
+1. I changed the bg color of the toggle exterior in the normal state of the portfolio since it was transparent before and kept overlapping with other elements because of its high x-index.
+2. I reused the profile styling for the crew profile pic I made, since it's literally identical 
+3. I styled the exterior div for the right-hand side details of the project, flex-direction row and all that
+4. Styled the title and sub-title of the section
+5. Styled the profile picture duh! Using the already existing styling ehe
+6. Styled the project title, description, spans for highlights, and divs with flex direction set to row for the stats
+7. I also added a little "disclaimer" for the second project since I technically never sent it to pixl. The rates are all real though. 
+8. <hr> tag, as usual at the bottom
+
+
+That's it! The last section's the contact page, can you believe we're almost done? I'm about to cry. 
+
+![image](https://cdn.hackclub.com/01a222c1-a4a8-70c8-a1fe-7542cb6b1380/paste-1795879443224.png)
+
+See you in the next one!
+
+Love,
+Meeran

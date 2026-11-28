@@ -21,9 +21,6 @@
     margin: 0;
 }
 
-.toggle-interior:hover{
-    cursor: pointer;
-}
 
 /** Toggle Button, Enabled (Pixl Mode my god these names are getting confusing lowk) **/
 .toggle-exterior.pixl-enabled{
