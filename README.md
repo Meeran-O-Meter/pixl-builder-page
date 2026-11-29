@@ -1,6 +1,6 @@
 # Hi! I'm Meeran.
 
-This is a portfolio, but one made and completed in honor of <a href= " https://pixl.hackclub.com/">Pixl</a>, a YSWS. It's a 2-mode website, where the first original version's my normal design system; and the second Pixl themed with colors, logos and fonts pulled straight from the original.
+This is a portfolio, but one made and completed in honor of <a href= " https://pixl.hackclub.com/">Pixl</a>, a YSWS. It's a 2-mode website, where the first original version's my normal design system; and the second Pixl themed with colors, logos and fonts pulled straight from the original. It was meant to be shipped to Pixl, but I decided to continue it after it ended and ship it to Phantom.
 
 ### How do you run it? 
 • Just a browser!
