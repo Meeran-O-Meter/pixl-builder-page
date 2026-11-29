@@ -46,3 +46,39 @@ contactForm.addEventListener("submit", async function (event) {
         contactForm.reset();
     };
 });
+
+//Pixl Form
+const successDiv = document.getElementById("successDiv");
+const pixlForm = document.getElementById("pixlContactForm");
+pixlForm.addEventListener("submit", async function (event) {
+    event.preventDefault();
+    const response = await fetch(pixlForm.action, {
+        method: "POST",
+        body: new FormData(pixlForm),
+        headers: {Accept: "application/json"}
+    });
+    if (response.ok){
+        successDiv.style.display = "block";
+        pixlForm.reset();
+    };
+});
+
+
+
+
+function updateClock(){
+    const currentTimeElement = document.getElementById("currentTimeElement");
+    const currentTime = new Date();
+    const myTime = currentTime.toLocaleTimeString('en-US', {
+        timeZone: 'Indian/Mauritius',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+    });
+
+
+    currentTimeElement.textContent = myTime;
+}
+updateClock()
+setInterval(updateClock, 1000)
+

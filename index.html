@@ -9,6 +9,10 @@
     <link id="pixlStyleSheet" rel="stylesheet" href="./css/pixl-style.css" disabled>
     <link rel="stylesheet" href="./css/base.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
     <link rel="icon" type="image/png" href="./assets/Pixl-Icon.png">
 </head>
 
@@ -329,6 +333,24 @@
             </div>
         </div>
         <hr class="end-of-page">
+
+        <div class="contact-section">
+            <div class="contact-title-div">
+                <p class="contact-title-1">Everyone deserves a way to contact the Core</p>
+                <p class="contact-title-2">And I help you do so by sending your letters to them!</p>
+            </div>
+            <form id="pixlContactForm" action="https://formspree.io/f/mwlowzwa" method="POST" class="contact-form">
+                <input placeholder="Title" name="Core Title" type="text" class="input-title">
+                <textarea placeholder="Enter what you need to be sent to The Core" name="Core Details" type="text" class="input-details"></textarea>
+                <button class="submit-button" type="submit">Submit</button>
+            </form>
+            <div class="form-subtext-div">
+                <p id="successDiv" style=" text-align: center; display: none; color: #52b985;">Sent! Your message will be delivered as soon as possible!</p>
+                <p class="contact-disclaimer">I only deliver letters  from 3 pm to 8pm by the way! Here’s my current time to keep track</p>
+                <p id="currentTimeElement" class="current-time"></p>
+                <ul class="current-status-ul"> <li class="current-status-li">Letters currently accepted</li></ul>
+            </div>
+        </div>
 
 
     </section>
