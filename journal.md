@@ -369,3 +369,41 @@ See you in the next one!
 
 Love,
 Meeran
+
+
+
+# 29 November 2025
+## Pixl Version: The Last Page (Contact Section)
+
+Damn. This is it.
+*HTML*
+1. Contact section's titles and subtitle
+2. Form with the custom action link  (I used the same one as in the original version)
+3. Title Input Bar
+4. Details TextArea
+5. A tiny subtext <p> mentioning my posting times hehe
+6. A live timer of my timezone
+7. The thing that took the most time: Making that damn square li centered and pretty in the "Letters currently accepted" text
+8. A hidden at first text for a success message when a letter is sent
+
+
+*CSS:*:
+1. Contact Form
+2. Contact title and subtitle
+3. The input bar and text are
+4. The subtexts under the form
+5. A hover, active and normal state of the submit button
+
+
+*JS*:
+1. I recopied the code I used for the first form initially, changing the IDs and the RoryDiv for my pixl success message div.
+2. I made the live clock of my timezone using a function that updates every second (obv, it's a clock)
+
+
+Aaand...that's it folks. We're done. There's definitely more responsive design implementations I could've done, but sigh. 
+
+![image](https://cdn.hackclub.com/01a22857-3fd6-782c-9f60-847908794487/paste-1795973134149.png)
+
+See you, in another project.
+Love,
+Meeran
